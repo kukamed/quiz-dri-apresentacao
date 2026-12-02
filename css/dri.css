@@ -1,0 +1,12 @@
+/* ==========================================================================
+   Quiz "Cada um no seu lugar" (DRI) · o que muda em relação à apresentação do quiz das Travessias
+   ========================================================================== */
+
+/* os rostos das cinco luzes: redondos, num aro dourado (como no painel do quiz) */
+.banco .casa img.rosto { border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 4px #E8B20E, 0 6px 10px rgba(40, 30, 20, .25); filter: none; }
+.kit img.rosto { width: 68px; height: 68px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 4px #E8B20E, 0 6px 10px rgba(40, 30, 20, .25); }
+.tatil .kit img.rosto { max-height: none; }
+body.fluido .kit img.rosto { width: 44px; height: 44px; box-shadow: 0 0 0 3px #E8B20E; }
+/* o kit do slide do feltro: duas fileiras de peças cabem acima da barra */
+.tatil .kit { margin-top: 18px; gap: 12px 18px; }
+.tatil .kit img { max-height: 66px; }
